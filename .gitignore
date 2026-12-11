@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+# data, results and generated figures stay out of the repository
+figures/data/
+figures/_cache/
+figures/*.pdf
+figures/*.png
+figures/proto/*.pdf
+figures/proto/*.png
+figures/per_model/
+cluster/incoming/
+*.csv
+*.npz
+*.pth
+*.log
+*.out

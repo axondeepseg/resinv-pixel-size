@@ -1,0 +1,28 @@
+{
+  "train_subjects": [
+    "sub-nyuMouse09",
+    "sub-nyuMouse10",
+    "sub-nyuMouse12",
+    "sub-nyuMouse13",
+    "sub-nyuMouse14",
+    "sub-nyuMouse26",
+    "sub-nyuMouse27",
+    "sub-nyuMouse28",
+    "sub-nyuMouse29",
+    "sub-nyuMouse30",
+    "sub-nyuMouse31",
+    "sub-nyuMouse32",
+    "sub-nyuMouse33",
+    "sub-nyuMouse34",
+    "sub-nyuMouse35",
+    "sub-nyuMouse36"
+  ],
+  "test_subjects": [
+    "sub-nyuMouse07",
+    "sub-nyuMouse11",
+    "sub-nyuMouse15",
+    "sub-nyuMouse25"
+  ],
+  "seed": 42,
+  "train_ratio": 0.8
+}

@@ -1,0 +1,2 @@
+# Scripts here run on Linux: keep LF endings regardless of the checkout OS.
+* text eol=lf

@@ -1,0 +1,15 @@
+# Versions of the environment the paper's models were trained and evaluated in (Python 3.12).
+nnunetv2==2.8.1
+batchgeneratorsv2==0.3.5
+torch==2.13.0
+monai==1.6.0
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+scikit-image==0.26.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+pillow==12.3.0
+umap-learn==0.6.0
+# analysis/morphometry.py only, in a separate environment:
+# AxonDeepSeg @ git+https://github.com/axondeepseg/axondeepseg@f3a2ad78d51f55b563736d9f479ff16aea80394c
